@@ -26,3 +26,9 @@ ChatGPT · Codex
 AI 产品设计 · Vibe Coding · Workflow Design · Human-AI Collaboration
 
 👉 [查看 Semester Flow 项目](./项目/学期流程/)
+
+### 02 纸间｜Editorial Layout Workbench
+
+个人 A4 图文排版工作台，记录视觉需求、导出问题与修改过程。
+
+[查看项目与开发记录](./projects/editorial-layout-workbench/README.md)
